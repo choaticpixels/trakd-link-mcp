@@ -1,0 +1,15 @@
+{
+  "name": "trakd-link-mcp",
+  "version": "1.0.0",
+  "description": "stdio bridge and docs for the hosted trakd.link MCP server (URL shortener with click analytics)",
+  "license": "MIT",
+  "private": true,
+  "type": "commonjs",
+  "bin": { "trakd-link-mcp": "index.js" },
+  "main": "index.js",
+  "scripts": { "start": "node index.js", "test": "node test.js" },
+  "engines": { "node": ">=18" },
+  "homepage": "https://trakd.link/api-docs",
+  "repository": { "type": "git", "url": "git+https://github.com/choaticpixels/trakd-link-mcp.git" },
+  "keywords": ["mcp", "url-shortener", "link-analytics", "qr-code", "model-context-protocol"]
+}

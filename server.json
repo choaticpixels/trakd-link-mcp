@@ -1,0 +1,9 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "link.trakd/trakd",
+  "title": "trakd.link URL shortener",
+  "description": "Shorten URLs, manage links and read click analytics. Human-approved sign-in, no keys in chat.",
+  "version": "1.0.0",
+  "websiteUrl": "https://trakd.link/api-docs",
+  "remotes": [{ "type": "streamable-http", "url": "https://trakd.link/mcp" }]
+}
